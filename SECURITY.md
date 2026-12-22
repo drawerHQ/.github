@@ -6,7 +6,7 @@ This policy covers every public drawerHQ repository that doesn't have its own `S
 
 Please report vulnerabilities privately. Don't open a public issue, discussion or pull request about one.
 
-Use GitHub's private vulnerability reporting: open the affected repository, go to its **Security** tab and choose **Report a vulnerability**.
+Email **security@drawer.sh**. The same address is in [drawer.sh/.well-known/security.txt](https://drawer.sh/.well-known/security.txt).
 
 Include what you can of:
 
