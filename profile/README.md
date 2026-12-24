@@ -26,7 +26,7 @@ We're drawerHQ, and we make drawer.sh: a drawer of the tools you reach for witho
 
 | Shelf | What it holds |
 | --- | --- |
-| **Tools** | Full products with their own docs and releases. The first is [**docent**](https://drawer.sh/tools/docent/), in-app help that maps the screen. Coming soon. |
+| **Tools** | Full products with their own docs and releases. The first is [**docent**](https://drawer.sh/tools/docent/), in-app help that maps the screen. 1.0 is out: [docs](https://docent.drawer.sh), [source](https://github.com/drawerHQ/docent). |
 | **Helpers** | Small packages and utilities that each do one job. On the way. |
 | **Scripts** | Agent Skills, CI recipes and config you drop into a project. On the way. |
 
